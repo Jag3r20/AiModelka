@@ -1,0 +1,2 @@
+# AiModelka
+Radsi se neptej
